@@ -226,7 +226,54 @@ Limitations:
 
 #### SemanticZoom
 
-Not yet supported
+```
+var zoomedInView = <ReactWinJS.ListView
+  itemDataSource={ratingsList.dataSource}
+  itemTemplate={zoomedInItemRenderer}
+  groupDataSource={ratingsList.groups.dataSource}
+  groupHeaderTemplate={zoomedInHeaderRenderer}
+  layout={zoomedInLayout} />;
+
+var zoomedOutView = <ReactWinJS.ListView
+  itemDataSource={ratingsList.groups.dataSource}
+  itemTemplate={zoomeOutItemRenderer}
+  layout={zoomedOutLayout} />;
+
+<ReactWinJS.SemanticZoom
+  zoomedInComponent={zoomedInView}
+  zoomedOutComponent={zoomedOutView} />
+
+// ...
+
+// itemDataSource
+function groupKey(item) {
+    return item.group;
+}
+function groupData(item) {
+    return { title: item.group; };
+}
+ratingsList: new WinJS.Binding.List([
+  { rating: 4, group: "A" },
+  { rating: 2, group: "A" },
+  { rating: 8, group: "B" },
+  { rating: 3, group: "B" }
+]).createGrouped(
+
+// renderers
+zoomedInItemRenderer: ReactWinJS.reactRenderer(function (item) {
+  return <div>This list view item's rating is: {item.data.rating}</div>;
+})
+zoomedInHeaderRenderer: ReactWinJS.reactRenderer(function (item) {
+  return <div>{item.data.title}</div>;
+})
+zoomeOutItemRenderer: ReactWinJS.reactRenderer(function (item) {
+  return <div>{item.data.title}</div>;
+})
+
+// layouts
+zoomedInLayout: { type: WinJS.UI.ListLayout }
+zoomedOutLayout: { type: WinJS.UI.ListLayout }
+```
 
 #### SplitView
 
