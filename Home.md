@@ -1,1 +1,3 @@
-Welcome to the react-winjs wiki!
+### Contents
+
+- [Documentation](Documentation)
