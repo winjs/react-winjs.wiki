@@ -257,7 +257,7 @@ ratingsList: new WinJS.Binding.List([
   { rating: 2, group: "A" },
   { rating: 8, group: "B" },
   { rating: 3, group: "B" }
-]).createGrouped(
+]).createGrouped(groupKey, groupData);
 
 // renderers
 zoomedInItemRenderer: ReactWinJS.reactRenderer(function (item) {
