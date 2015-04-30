@@ -21,7 +21,7 @@ Events are exposed as camel cased props that begin with `on`. For example, WinJS
 
 ### Controls: Example Usages
 
-#### AppBar and AppBarCommand
+#### AppBar
 
 ```
 <ReactWinJS.AppBar>
@@ -106,7 +106,7 @@ flipViewItemRenderer: ReactWinJS.reactRenderer(function (item) {
 this.refs.flyout.show(anchorElement);
 ```
 
-#### Hub and Hub.Section
+#### Hub
 
 ```
 <ReactWinJS.Hub>
@@ -160,7 +160,7 @@ listViewItemRenderer: ReactWinJS.reactRenderer(function (item) {
 listViewLayout: new WinJS.UI.ListLayout();
 ```
 
-#### Menu and Menu.Command
+#### Menu
 
 ```
 <ReactWinJS.Menu ref="menu">
@@ -193,7 +193,7 @@ Limitations:
   - Each `NavBarCommand` must have a `key`.
   - The `NavBarCommand`'s `ref` prop does not work.
 
-#### Pivot and Pivot.Item
+#### Pivot
 
 ```
 <ReactWinJS.Pivot>
