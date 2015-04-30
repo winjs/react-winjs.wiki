@@ -157,7 +157,7 @@ listViewItemRenderer: ReactWinJS.reactRenderer(function (item) {
 })
 
 // layout
-listViewLayout: new WinJS.UI.ListLayout();
+listViewLayout: { WinJS.UI.ListLayout }
 ```
 
 #### Menu
