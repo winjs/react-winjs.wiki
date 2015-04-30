@@ -30,6 +30,16 @@ Events are exposed as camel cased props that begin with `on`. For example, WinJS
 </ReactWinJS.AppBar>
 ```
 
+In WinJS, there is the `WinJS.UI.AppBarCommand` which has a `type` property. `react-winjs` differs in that it provides several components which map to `WinJS.UI.AppBarCommand` and each corresponds to a different value of the `type` property. Here's a summary of how that works:
+
+`react-winjs` Component | `WinJS.UI.AppBarCommand` `type` Property | Notes
+--- | --- | ---
+`ReactWinJS.AppBar.Button` | `"button"` |
+`ReactWinJS.AppBar.Toggle` | `"toggle"` | Control its state with the `selected` prop
+`ReactWinJS.AppBar.Separator` | `"separator"` |
+`ReactWinJS.AppBar.ContentCommand` | `"content"` | Provide the custom content as the child
+`ReactWinJS.AppBar.FlyoutCommand` | `"flyout"` | Provide the `Flyout`/`Menu` with the `flyoutComponent` prop
+
 Limitations:
   - Each `AppBar` command must have a `key`.
   - The `AppBar` command's `ref` prop does not work.
@@ -307,6 +317,16 @@ zoomedOutLayout: { type: WinJS.UI.ListLayout }
     <ReactWinJS.ToolBar.Button key="remove" label="Another ToolBar command" icon="remove" />
 </ReactWinJS.ToolBar>
 ```
+
+In WinJS, there is the `WinJS.UI.Command` which has a `type` property. `react-winjs` differs in that it provides several components which map to `WinJS.UI.Command` and each corresponds to a different value of the `type` property. Here's a summary of how that works:
+
+`react-winjs` Component | `WinJS.UI.Command` `type` Property | Notes
+--- | --- | ---
+`ReactWinJS.ToolBar.Button` | `"button"` |
+`ReactWinJS.ToolBar.Toggle` | `"toggle"` | Control its state with the `selected` prop
+`ReactWinJS.ToolBar.Separator` | `"separator"` |
+`ReactWinJS.ToolBar.ContentCommand` | `"content"` | Provide the custom content as the child
+`ReactWinJS.ToolBar.FlyoutCommand` | `"flyout"` | Provide the `Flyout`/`Menu` with the `flyoutComponent` prop
 
 Limitations:
   - Each `ToolBar` command must have a `key`.
