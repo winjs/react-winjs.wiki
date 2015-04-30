@@ -144,7 +144,6 @@ Limitations:
   itemDataSource={this.props.ratingsList.dataSource}
   itemTemplate={listViewItemRenderer}
   layout={listViewLayout} />
-</ReactWinJS.ListView>
 
 // ...
 
@@ -157,7 +156,7 @@ listViewItemRenderer: ReactWinJS.reactRenderer(function (item) {
 })
 
 // layout
-listViewLayout: { WinJS.UI.ListLayout }
+listViewLayout: { type: WinJS.UI.ListLayout }
 ```
 
 #### Menu
