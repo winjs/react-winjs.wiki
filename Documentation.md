@@ -183,6 +183,15 @@ listViewLayout: { type: WinJS.UI.ListLayout }
 this.refs.menu.winControl.show(anchorElement);
 ```
 
+In WinJS, there is the `WinJS.UI.MenuCommand` which has a `type` property. `react-winjs` differs in that it provides several components which map to `WinJS.UI.MenuCommand` and each corresponds to a different value of the `type` property. Here's a summary of how that works:
+
+`react-winjs` Component | `WinJS.UI.MenuCommand` `type` Property | Notes
+--- | --- | ---
+`ReactWinJS.Menu.Button` | `"button"` |
+`ReactWinJS.Menu.Toggle` | `"toggle"` | Control its state with the `selected` prop
+`ReactWinJS.Menu.Separator` | `"separator"` |
+`ReactWinJS.Menu.FlyoutCommand` | `"flyout"` | Provide the `Flyout`/`Menu` with the `flyoutComponent` prop
+
 Limitations:
   - Each `Menu` command must have a `key`.
   - The `Menu` command's `ref` prop does not work.
