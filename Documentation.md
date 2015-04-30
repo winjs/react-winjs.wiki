@@ -4,8 +4,12 @@
 
 ### API Differences from WinJS
 
-For the most part, the props of the `react-winjs` React components match the properties of the WinJS controls. The React components have one additional prop:
-  - `className`: Manipulates the className of the root element of the WinJS control. What's interesting about a control's root element is that, not only might you want to manipulate it from React, but WinJS controls themselves typically manipulate their root elements. For example, the `ListView` will add classes such as `win-listview` and `win-disposable` to its root element. The `className` prop enables you to contribute to the root element's class names without stomping on the ones that WinJS added.
+For the most part, the props of the `react-winjs` React components match the properties of the WinJS controls. Each React component has a few additional props which are applied to the root element of the WinJS control:
+  - `className`: A string representing the element's CSS className.
+  - `style`: An object where the keys are camel cased CSS attributes and the values are the corresponding values of those attributes.
+  - `id`: A string representing the element's id.
+
+What's interesting about a control's root element is that, not only might you want to manipulate it from React, but WinJS controls themselves typically manipulate their root elements. For example, the `ListView` will add classes such as `win-listview` and `win-disposable` to its root element. `react-winjs` implements the `style` and `className` props specially such that you can contribute to the root element's class names and styles without stomping on the ones that WinJS added.
 
 Each component provides a property called `winControl` which returns the instance of the WinJS control. For example, `winControl` on a `react-winjs` ListView component will return an instance of `WinJS.UI.ListView`.
 
@@ -21,16 +25,14 @@ Events are exposed as camel cased props that begin with `on`. For example, WinJS
 
 ```
 <ReactWinJS.AppBar>
-    <ReactWinJS.AppBarCommand key="home" icon="home" label="Home" />
-    <ReactWinJS.AppBarCommand key="save" icon="save" label="Save" />
+    <ReactWinJS.AppBar.Button key="home" icon="home" label="Home" />
+    <ReactWinJS.AppBar.Button key="save" icon="save" label="Save" />
 </ReactWinJS.AppBar>
 ```
 
 Limitations:
-  - Each `AppBarCommand` must have a `key`.
-  - The `AppBarCommand`'s `ref` prop does not work.
-  - `AppBarCommand.type` is initialize only. Once you set it, you cannot change it without creating a new component with a new key.
-  - `AppBarCommand.flyout` doesn't work.
+  - Each `AppBar` command must have a `key`.
+  - The `AppBar` command's `ref` prop does not work.
 
 #### AutoSuggestBox
 
@@ -43,10 +45,6 @@ Limitations:
 ```
 <ReactWinJS.BackButton />
 ```
-
-#### Command
-
-See [ToolBar](#toolbar)
 
 #### ContentDialog
 
@@ -108,25 +106,25 @@ flipViewItemRenderer: ReactWinJS.reactRenderer(function (item) {
 this.refs.flyout.show(anchorElement);
 ```
 
-#### Hub and HubSection
+#### Hub and Hub.Section
 
 ```
 <ReactWinJS.Hub>
-    <ReactWinJS.HubSection key="sectionA" header="First section" isHeaderStatic={true}>
+    <ReactWinJS.Hub.Section key="sectionA" header="First section" isHeaderStatic={true}>
       <div>Hubs are useful for varied content</div>
-    </ReactWinJS.HubSection>
-    <ReactWinJS.HubSection key="sectionB" header="The second section">
+    </ReactWinJS.Hub.Section>
+    <ReactWinJS.Hub.Section key="sectionB" header="The second section">
       <div>This hub is boring however, it only contains one piece of dynamic content: {ratings.length}</div>
-    </ReactWinJS.HubSection>
-    <ReactWinJS.HubSection key="sectionC" header="The tail...">
+    </ReactWinJS.Hub.Section>
+    <ReactWinJS.Hub.Section key="sectionC" header="The tail...">
       <div>Because it's only purpose is to show how to create a hub</div>
-    </ReactWinJS.HubSection>
+    </ReactWinJS.Hub.Section>
 </ReactWinJS.Hub>
 ```
 
 Limitations:
-  - Each `HubSection` must have a `key`.
-  - The `HubSection`'s `ref` prop does not work.
+  - Each `Hub.Section` must have a `key`.
+  - The `Hub.Section`'s `ref` prop does not work.
 
 #### ItemContainer
 
@@ -162,12 +160,12 @@ listViewItemRenderer: ReactWinJS.reactRenderer(function (item) {
 listViewLayout: new WinJS.UI.ListLayout();
 ```
 
-#### Menu and MenuCommand
+#### Menu and Menu.Command
 
 ```
 <ReactWinJS.Menu ref="menu">
-    <ReactWinJS.MenuCommand key="commandA" label="command the first" />
-    <ReactWinJS.MenuCommand key="commandB" label="command the second" />
+    <ReactWinJS.Menu.Button key="commandA" label="command the first" />
+    <ReactWinJS.Menu.Button key="commandB" label="command the second" />
 </ReactWinJS.Menu>
 
 // ...
@@ -177,10 +175,8 @@ this.refs.menu.winControl.show(anchorElement);
 ```
 
 Limitations:
-  - Each `MenuCommand` must have a `key`.
-  - The `MenuCommand`'s `ref` prop does not work.
-  - `MenuCommand.type` is initialize only. Once you set it, you cannot change it without creating a new component with a new key.
-  - `MenuCommand.flyout` doesn't work.
+  - Each `Menu` command must have a `key`.
+  - The `Menu` command's `ref` prop does not work.
 
 #### NavBar and friends
 
@@ -197,25 +193,25 @@ Limitations:
   - Each `NavBarCommand` must have a `key`.
   - The `NavBarCommand`'s `ref` prop does not work.
 
-#### Pivot and PivotItem
+#### Pivot and Pivot.Item
 
 ```
 <ReactWinJS.Pivot>
-    <ReactWinJS.PivotItem key="itemA" header="First">
+    <ReactWinJS.Pivot.Item key="itemA" header="First">
       <div>Pivots are useful for varied content</div>
-    </ReactWinJS.PivotItem>
-    <ReactWinJS.PivotItem key="itemB" header="Second">
+    </ReactWinJS.Pivot.Item>
+    <ReactWinJS.Pivot.Item key="itemB" header="Second">
       <div>This Pivot is boring however, it only contains one piece of dynamic content: {ratings.length}</div>
-    </ReactWinJS.PivotItem>
-    <ReactWinJS.PivotItem key="itemC" header="Tail...">
+    </ReactWinJS.Pivot.Item>
+    <ReactWinJS.Pivot.Item key="itemC" header="Tail...">
       <div>Because it's only purpose is to show how to create a Pivot</div>
-    </ReactWinJS.PivotItem>
+    </ReactWinJS.Pivot.Item>
 </ReactWinJS.Pivot>
 ```
 
 Limitations:
-  - Each `PivotItem` must have a `key`.
-  - The `PivotItem`'s `ref` prop does not work.
+  - Each `Pivot.Item` must have a `key`.
+  - The `Pivot.Item`'s `ref` prop does not work.
 
 #### Rating
 
@@ -261,16 +257,14 @@ Not yet supported
 
 ```
 <ReactWinJS.ToolBar>
-    <ReactWinJS.Command key="add" label="This is a ToolBar command" icon="add" />
-    <ReactWinJS.Command key="remove" label="Another ToolBar command" icon="remove" />
+    <ReactWinJS.ToolBar.Button key="add" label="This is a ToolBar command" icon="add" />
+    <ReactWinJS.ToolBar.Button key="remove" label="Another ToolBar command" icon="remove" />
 </ReactWinJS.ToolBar>
 ```
 
 Limitations:
-  - Each `Command` must have a `key`.
-  - The `Command`'s `ref` prop does not work.
-  - `Command.type` is initialize only. Once you set it, you cannot change it without creating a new component with a new key.
-  - `Command.flyout` doesn't work.
+  - Each `ToolBar` command must have a `key`.
+  - The `ToolBar` command's `ref` prop does not work.
 
 #### Tooltip
 
