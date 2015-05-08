@@ -55,6 +55,9 @@ Limitations:
   - Each `AppBar` command must have a `key`.
   - The `AppBar` command's `ref` prop does not work.
 
+Special props for `AppBar.FlyoutCommand`:
+  - `flyoutComponent`: Takes a React component and uses it as the `Flyout`/`Menu` associated with the `FlyoutCommand`.
+
 #### AutoSuggestBox
 
 ```
@@ -211,6 +214,9 @@ Limitations:
   - Each `Menu` command must have a `key`.
   - The `Menu` command's `ref` prop does not work.
 
+Special props for `Menu.FlyoutCommand`:
+  - `flyoutComponent`: Takes a React component and uses it as the `Flyout`/`Menu` associated with the `FlyoutCommand`.
+
 #### NavBar and friends
 
 ```
@@ -366,6 +372,9 @@ In WinJS, there is the `WinJS.UI.Command` which has a `type` property. `react-wi
 Limitations:
   - Each `ToolBar` command must have a `key`.
   - The `ToolBar` command's `ref` prop does not work.
+
+Special props for `ToolBar.FlyoutCommand`:
+  - `flyoutComponent`: Takes a React component and uses it as the `Flyout`/`Menu` associated with the `FlyoutCommand`.
 
 #### Tooltip
 
