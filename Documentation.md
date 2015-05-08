@@ -169,6 +169,10 @@ listViewItemRenderer: ReactWinJS.reactRenderer(function (item) {
 listViewLayout: { type: WinJS.UI.ListLayout }
 ```
 
+Special props:
+  - `headerComponent`: Takes a React component and uses it as the `header` of the `ListView`.
+  - `footerComponent`: Takes a React component and uses it as the `footer` of the `ListView`.
+
 #### Menu
 
 ```
@@ -210,6 +214,9 @@ Limitations:
 Limitations:
   - Each `NavBarCommand` must have a `key`.
   - The `NavBarCommand`'s `ref` prop does not work.
+
+Special props for `NavBarCommand`:
+  - `onClick`: Takes a callback which is invoked whenever the `NavBarCommand` is clicked.
 
 #### Pivot
 
@@ -294,13 +301,21 @@ zoomedInLayout: { type: WinJS.UI.ListLayout }
 zoomedOutLayout: { type: WinJS.UI.ListLayout }
 ```
 
+Special props:
+  - `zoomedInComponent`: Takes a React component and uses it as the zoomed in view of the `SemanticZoom`.
+  - `zoomedOutComponent`: Takes a React component and uses it as the zoomed out view of the `SemanticZoom`.
+
 #### SplitView
 
 ```
 <ReactWinJS.SplitView
   paneComponent={<div>SplitView Navigation Pane</div>}
-  contentComponent={<div>SplitView Content Area</div>} />
+  contentComponent={<div>SplitView Content Area</div>} />\
 ```
+
+Special props:
+  - `paneComponent`: Takes a React component and mounts it inside of the `paneElement` of the `SplitView`.
+  - `contentComponent`: Takes a React component and mounts it inside of the `contentElement` of the `SplitView`.
 
 #### TimePicker
 
@@ -349,3 +364,6 @@ Limitations:
   <div>This has a tooltip, hover and see...</div>
 </ReactWinJS.Tooltip>
 ```
+
+Special props:
+  - `contentComponent`: Takes a React component and uses it as the `contentElement` of the `Tooltip`.
