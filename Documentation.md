@@ -22,6 +22,10 @@ Each component provides a property called `winControl` which returns the instanc
 
 Events are exposed as camel cased props that begin with `on`. For example, WinJS's `onbeforeshow` event is exposed as the `onBeforeShow` prop.
 
+#### Special Props
+
+Some `react-winjs` components have additional props which don't map directly to any property on the WinJS control. For example, the `react-winjs` SplitView has a `paneComponent` prop which enables you to specify the pane's content as a React component. Such special props are noted under the documentation for the particular control.
+
 ### Utility Functions
 
 - `reactRenderer(componentFunction)`: Enables an `itemTemplate` to be specified as a React component. Given a function that returns a React component, returns an item renderer function that can be used with WinJS controls. See the [FlipView](#flipview) and [ListView](#listview) examples.
