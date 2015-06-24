@@ -324,7 +324,6 @@ Special props:
 #### SplitView and SplitViewPaneToggle
 
 ```
-
 var splitViewId = "mySplitView";
 var pane = (
   <div>
