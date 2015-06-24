@@ -266,12 +266,6 @@ Special props:
 <ReactWinJS.Rating maxRating={5} userRating={this.state.rating} />
 ```
 
-#### SearchBox
-
-```
-<ReactWinJS.SearchBox placeholderText="Search" />
-```
-
 #### SemanticZoom
 
 ```
