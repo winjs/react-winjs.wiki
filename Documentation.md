@@ -256,6 +256,10 @@ Limitations:
   - Each `Pivot.Item` must have a `key`.
   - The `Pivot.Item`'s `ref` prop does not work.
 
+Special props:
+  - `customLeftHeaderComponent`: Takes a React component and uses it as the `customLeftHeader` of the `Pivot`.
+  - `customRightHeaderComponent`: Takes a React component and uses it as the `customRightHeader` of the `Pivot`.
+
 #### Rating
 
 ```
