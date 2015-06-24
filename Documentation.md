@@ -11,6 +11,7 @@ For the most part, the props of the `react-winjs` React components match the pro
     - `number`: In general, the number is converted to a `string` and `"px"` is appended to it. Some CSS properties are unitless (e.g. `opacity`, `flexGrow`) and these numbers are left as is.
     - `falsy`: Falsy values except `0` are treated as an empty string so they end up clearing the CSS property.
   - `id`: A string representing the element's id.
+  - `aria-controls`, `aria-expanded`: A string representing the value of the aria attribute.
 
 What's interesting about a control's root element is that, not only might you want to manipulate it from React, but WinJS controls themselves typically manipulate their root elements. For example, the `ListView` will add classes such as `win-listview` and `win-disposable` to its root element. `react-winjs` implements the `style` and `className` props specially such that you can contribute to the root element's class names and styles without stomping on the ones that WinJS added.
 
