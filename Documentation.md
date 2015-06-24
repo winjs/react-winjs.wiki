@@ -321,17 +321,33 @@ Special props:
   - `zoomedInComponent`: Takes a React component and uses it as the zoomed in view of the `SemanticZoom`.
   - `zoomedOutComponent`: Takes a React component and uses it as the zoomed out view of the `SemanticZoom`.
 
-#### SplitView
+#### SplitView and SplitViewPaneToggle
 
 ```
+
+var splitViewId = "mySplitView";
+var pane = (
+  <div>
+    <ReactWinJS.SplitViewPaneToggle
+      aria-controls={splitViewId}
+      paneOpened={this.state.paneOpened} />
+  </div>
+);
+
 <ReactWinJS.SplitView
-  paneComponent={<div>SplitView Navigation Pane</div>}
-  contentComponent={<div>SplitView Content Area</div>} />\
+  id={splitViewId}
+  paneComponent={pane}
+  contentComponent={<div>SplitView Content Area</div>}
+  paneOpened={this.state.paneOpened}
+  onAfterClose={this.handlePaneClosed} />
 ```
 
-Special props:
+Special props for `SplitView`:
   - `paneComponent`: Takes a React component and mounts it inside of the `paneElement` of the `SplitView`.
   - `contentComponent`: Takes a React component and mounts it inside of the `contentElement` of the `SplitView`.
+
+Special props for `SplitViewPaneToggle`:
+  - `paneOpened`: A boolean representing whether or not the `SplitView` pane associated with the `SplitViewPaneToggle` is opened. This information is communicated to screen reader users when they put focus on the `SplitViewPaneToggle`. In order for this to work, it's also important that the `SplitView`'s `id` prop matches the `SplitViewPaneToggle`'s `aria-controls` prop.
 
 #### TimePicker
 
