@@ -128,7 +128,7 @@ flipViewItemRenderer: ReactWinJS.reactRenderer(function (item) {
 // ...
 
 // In an event handler:
-this.refs.flyout.show(anchorElement);
+this.refs.flyout.winControl.show(anchorElement);
 ```
 
 #### Hub
