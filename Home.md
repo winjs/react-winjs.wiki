@@ -1,3 +1,7 @@
 ### Contents
 
 - [Documentation](Documentation)
+
+### Notes for maintainers of react-winjs
+
+- [Upgrading react-winjs to a new version of WinJS](Upgrading-react-winjs-to-a-new-version-of-WinJS)
