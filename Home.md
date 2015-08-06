@@ -1,6 +1,7 @@
 ### Contents
 
 - [Documentation](Documentation)
+- [Changelog](Changelog)
 
 ### Notes for maintainers of react-winjs
 
