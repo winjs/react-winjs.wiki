@@ -218,24 +218,6 @@ Limitations:
 Special props for `Menu.FlyoutCommand`:
   - `flyoutComponent`: Takes a React component and uses it as the `Flyout`/`Menu` associated with the `FlyoutCommand`.
 
-#### NavBar and friends
-
-```
-<ReactWinJS.NavBar>
-    <ReactWinJS.NavBarContainer>
-        <ReactWinJS.NavBarCommand key="home" label="Home" icon="home" tooltip="Go home!!" />
-        <ReactWinJS.NavBarCommand key="save" label="Save" icon="save" />
-    </ReactWinJS.NavBarContainer>
-</ReactWinJS.NavBar>
-```
-
-Limitations:
-  - Each `NavBarCommand` must have a `key`.
-  - The `NavBarCommand`'s `ref` prop does not work.
-
-Special props for `NavBarCommand`:
-  - `onClick`: Takes a callback which is invoked whenever the `NavBarCommand` is clicked.
-
 #### Pivot
 
 ```
@@ -330,6 +312,15 @@ var pane = (
     <ReactWinJS.SplitViewPaneToggle
       aria-controls={splitViewId}
       paneOpened={this.state.paneOpened} />
+
+    <ReactWinJS.SplitView.Command
+      label="Home"
+      icon="home"
+      onInvoked={this.handleGoToHome} />
+    <ReactWinJS.SplitView.Command
+      label="Settings"
+      icon="settings"
+      onInvoked={this.handleGoToSettings} />
   </div>
 );
 
