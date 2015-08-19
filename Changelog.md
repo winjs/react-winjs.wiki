@@ -1,2 +1,12 @@
+# v2.0
+
+* Updated to support WinJS 4.2 ([ad31a71](https://github.com/winjs/winjs/commit/ad31a715825fd809a4416c4c0e78c994675f3b1a))
+
+## Breaking Changes
+* Removed the `NavBar`, `NavBarContainer`, and `NavBarCommand` components. If you were using a `NavBarCommand` inside of a `SplitView`, you should now be using a `SplitView.Command` instead.
+
+## New Features
+* Introduced the `SplitView.Command` component.
+
 # v1.1
 * Updated to support WinJS 4.1 ([a6a7320](https://github.com/winjs/react-winjs/commit/a6a7320409c3b77722db5e08444f970d6077dba5))
