@@ -12,4 +12,13 @@
 
   Note any properties that were added, removed, or edited in [`RawControlApis`](https://github.com/winjs/react-winjs/blob/e5fc2689391263550685866e169d8c50d31bb51e/react-winjs.js#L3-L1461) in the diff. If the `PropHandler` it'll be assigned by default based on the description above isn't appropriate or if you'd like to add an additional prop to the react-winjs component to make usage from React more convenient, you'll need to specify an appropriate `PropHandler` in [`ControlApis`](https://github.com/winjs/react-winjs/blob/e5fc2689391263550685866e169d8c50d31bb51e/react-winjs.js#L2362-L2661) near the bottom of the file. Review the built-in list of [`PropHandlers`](https://github.com/winjs/react-winjs/blob/e5fc2689391263550685866e169d8c50d31bb51e/react-winjs.js#L1766-L2085) to see if there's one you can use.
 
-4. Update the [Documentation](Documentation) and [examples](https://github.com/winjs/react-winjs/tree/master/examples) if needed.
+4. [`package.json`](/winjs/react-winjs/blob/master/package.json). Update the [version number of WinJS](/winjs/react-winjs/blob/a26aab728877f4d3e59a874d6fc5dc7637071f06/package.json#L21) in `peerDependencies` in the [`package.json`](/winjs/react-winjs/blob/master/package.json) file.
+
+5. [`README.md`](/winjs/react-winjs/blob/master/README.md). Update all references to the WinJS version in [`README.md`](/winjs/react-winjs/blob/master/README.md).
+
+6. [examples](/winjs/react-winjs/tree/master/examples).
+  - Update each [example](/winjs/react-winjs/tree/master/examples) to use the latest version of WinJS.
+  - Update each [example](/winjs/react-winjs/tree/master/examples) based on API changes that occurred in WinJS.
+  - Add/remove/update [showcase example](/winjs/react-winjs/tree/master/examples/showcase) based on API changes to WinJS.
+
+6. Update the [Documentation](Documentation)
