@@ -19,6 +19,8 @@
 6. [examples](/winjs/react-winjs/tree/master/examples).
   - Update each [example](/winjs/react-winjs/tree/master/examples) to use the latest version of WinJS.
   - Update each [example](/winjs/react-winjs/tree/master/examples) based on API changes that occurred in WinJS.
-  - Add/remove/update [showcase example](/winjs/react-winjs/tree/master/examples/showcase) based on API changes to WinJS.
+  - Add examples to the [showcase example](/winjs/react-winjs/tree/master/examples/showcase) based on new APIs in WinJS.
 
-6. Update the [Documentation](Documentation)
+7. Update the [Documentation](Documentation)
+
+As a reference, here's the commit which updated react-winjs to WinJS 4.2: [ad31a7](/winjs/react-winjs/commit/ad31a715825fd809a4416c4c0e78c994675f3b1a)
