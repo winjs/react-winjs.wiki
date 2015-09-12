@@ -1,3 +1,7 @@
+# v2.3.0
+
+* Updated to support [WinJS](https://github.com/winjs/winjs/wiki/Changelog) 4.3
+
 # v2.0.0
 
 * Updated to support [WinJS](https://github.com/winjs/winjs/wiki/Changelog) 4.2 ([ad31a71](https://github.com/winjs/react-winjs/commit/ad31a715825fd809a4416c4c0e78c994675f3b1a))
