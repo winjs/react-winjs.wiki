@@ -1,6 +1,6 @@
 # v2.3.0
 
-* Updated to support [WinJS](https://github.com/winjs/winjs/wiki/Changelog) 4.3
+* Updated to support [WinJS 4.3](https://github.com/winjs/winjs/wiki/Changelog)
 
 # v2.0.0
 
