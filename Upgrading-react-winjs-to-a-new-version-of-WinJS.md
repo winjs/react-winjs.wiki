@@ -1,4 +1,4 @@
-1. Run [`winjs-control-apis`](https://github.com/rigdern/winjs-control-apis) on the latest `winjs.d.ts` file. This will generate data about the WinJS control API surface that `react-winjs` can consume.
+1. Run [`winjs-control-apis`](https://github.com/winjs/winjs-control-apis) on the latest `winjs.d.ts` file. This will generate data about the WinJS control API surface that `react-winjs` can consume.
 2. Replace the [definition of `RawControlApis`](https://github.com/winjs/react-winjs/blob/e5fc2689391263550685866e169d8c50d31bb51e/react-winjs.js#L3-L1461) with the output from the tool.
 3. View the diff of your changes to `react-winjs.js`.
 
