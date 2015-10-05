@@ -23,4 +23,4 @@
 
 7. Update the [Documentation](Documentation)
 
-As a reference, here's the commit which updated react-winjs to WinJS 4.2: [ad31a7](/winjs/react-winjs/commit/ad31a715825fd809a4416c4c0e78c994675f3b1a)
+As a reference, here's the commit which updated react-winjs to WinJS 4.4: [0cd339](https://github.com/winjs/react-winjs/commit/0cd339aff891b798d605ca6e8510440edd713674)
