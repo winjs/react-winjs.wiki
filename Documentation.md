@@ -79,7 +79,7 @@ Special props for `AppBar.FlyoutCommand`:
   title="Urgent Message"
   primaryCommandText="OK"
   secondaryCommandText="Cancel"
-/>
+>
   <div>
     This content will appear in the body of the ContentDialog. You can put <i>arbitrary</i> HTML in here.
   </div>
