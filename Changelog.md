@@ -1,3 +1,7 @@
+# v2.5.0
+
+* Updated to support [React 15](https://facebook.github.io/react)
+
 # v2.4.0
 
 * Updated to support [WinJS 4.4](https://github.com/winjs/winjs/wiki/Changelog)
